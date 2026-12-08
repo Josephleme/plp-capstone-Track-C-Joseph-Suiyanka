@@ -1,5 +1,7 @@
 # PLP Sugar Analytics Capstone - Track C: Agriculture & Climate
 
+Live Looker Studio Dashboard Link: [https://datastudio.google.com/reporting/61190b84-c461-43ef-aa26-09ccb78f7ba2]
+
 ## Phase 1: Project Brief & Problem Framing
 
 ### 1. Senior Stakeholder
@@ -23,3 +25,28 @@
 *   **Analytical Precision:** Construction of a verified relational SQLite database containing cleaned structural records across both datasets with zero duplication errors.
 *   **Statistical Robustness:** Completion of a statistically sound correlation or regression model establishing a clear baseline confidence level ($p < 0.05$) between structural rainfall anomalies and sugar output.
 *   **Stakeholder Adoption:** Delivery of a functional, live Looker Studio dashboard mapping out production zones against supply scorecards alongside a clean summary matrix filterable by non-technical ministry stakeholders in Excel.
+
+##  Live Interactive Dashboard
+The data architecture has been fully compiled and visualized in an interactive multi-page dashboard tailored for ministerial monitoring.
+
+*   **🔗 Live Looker Studio Dashboard Link:** [https://datastudio.google.com/reporting/61190b84-c461-43ef-aa26-09ccb78f7ba2]
+*   ** Visual Export Archive:** A physical file of the completed interactive canvas is also available at `reports/visual_report.pdf`.
+
+---
+
+## Repository Setup & Local Replication
+
+Follow these steps to safely replicate this environment, audit the datasets, and run the analytical queries:
+
+### 1. Environment Initialization
+Clone the repository and install the required dependencies using pip:
+```bash
+git clone https://github.com/Josephleme/plp-capstone-Track-C-Joseph-Suiyanka
+cd plp-capstone-Track-C-Joseph-Suiyanka
+pip install -r requirements.txt
+```
+
+### 2. Execution Pipeline
+1. Run the data quality audit notebook inside `notebooks/01_cleaning.ipynb` to regenerate the relational tables.
+2. Open `notebooks/02_eda.ipynb` to view the climate volatility and sugarcane extraction distributions.
+3. Open `notebooks/03_analysis.ipynb` to run the statistical significance models and export the stakeholder spreadsheet framework.
