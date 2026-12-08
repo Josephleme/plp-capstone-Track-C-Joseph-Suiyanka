@@ -1,5 +1,7 @@
 # PLP Sugar Analytics Capstone - Track C: Agriculture & Climate
 
+Live Looker Studio Dashboard Link: [https://datastudio.google.com/reporting/61190b84-c461-43ef-aa26-09ccb78f7ba2]
+
 ## Phase 1: Project Brief & Problem Framing
 
 ### 1. Senior Stakeholder
